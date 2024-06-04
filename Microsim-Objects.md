@@ -1,0 +1,105 @@
+Currently, there are 3 main objects in Microsim: Person objects, Population objects and Trial objects.
+
+### Objects
+Each object includes mainly 3 things: its state, its functions and its models.
+An object's state is essentially the information it stores, what an object ''knows''.
+An object's functions are about what the object ''can do''.
+An object's models are specific ''instructions'' that some of the object's functions require.
+For example, a Person object has a state which is defined by the information it stores.
+A Person object also has functions which allow the object to ''do things''.
+A Person object does not include any models at this point.
+Similarly, Population objects store information, have functions and models, and the same is true for Trial objects.
+
+### Object Hierarchy
+The main 3 objects of Microsim, have a level of organization, that is, there is a hierarchy in the simulation objects.
+Person objects are the lowest level object in Microsim. 
+Population objects are the next highest level object because a Population object consists of one or more Person objects.
+Trial objects are the next highest level object because a Trial object consists of one or more Population objects.
+The 3 objects represent 3 different levels, with Person objects being at the lowest level, and Trial objects at the highest level.
+
+### Object States
+The hierarchy of the Person, Population and Trial objects is reflected on the states of these objects.
+The state of a Population object is essentially the superset of the states of all of its Person objects.
+Similarly, the state of a Trial object is the superset of the states of all of its Population objects.
+
+#### Person Object State
+Person objects store information regarding a person's past and present.
+There are 3 types of information that Person objects store: risk factors, treatments and outcomes.
+The state of a Person object consists of all of its risk factors, treatments and outcomes, past and present.
+Thus, a Person object stores information about its past and current risk factors, past and current treatments, past and current outcomes.
+
+#### Population Object State
+Population objects store information about one or more Person objects.
+The state of a Population object consists of the states of all Person objects in the Population, thus it includes the past and present risk factors,
+the past and present treatments, the past and present outcomes of all Person objects in the Population.
+
+#### Trial Object State
+Trial objects store information about one or more Population objects.
+The state of a Trial object consists of the states of all Population objects in the Trial.
+Thus it includes the past and present risk factors, the past and present treatments, the past and present outcomes of all Person objects in all Populations
+in the Trial object.
+
+### Object Functions
+The hierarchy of the Person, Population and Trial objects is also reflected on the functions of these objects.
+Functions of a Population object may utilize functions of its Person objects and similarly functions of a Trial object may
+utilize functions of its Population objects.
+Typically an object's functions allow it to either modify its state or report useful information about its state.
+Object functions utilize the object's state, may utilize the object's models, and may require additional models.
+
+#### Person Object Functions
+The most important function of a Person object allow it to modify its state by predicting its future state and advancing
+in that future state.
+So, a Person object can predict future risk factors, future treatments and future outcomes.
+This information is used to alter the object's state by making the predicted future state to be the current state of the 
+Person object by advancing the time by one year.
+In Microsim, the function used for this is called ''advance'', since the object is advancing to the future.
+Other functions of a Person object can report information about the state of that Person object, for example, 
+if that object ever had a stroke outcome.
+
+#### Population Object Functions
+The most important function of a Population object allow it to modify its present state by predicting its future state
+and advancing to that future state.
+So, a Population object, with the use of the advance function, can predict the future risk factors,
+the future treatments, and the future outcomes for all of its Person objects.
+Other functions of a Population object can report information about the state of that Population object, for example,
+what percentage of its Person objects had a stroke.
+This is accomplished by applying the Person object function about the presence of a stroke outcome to all Person objects
+of the Population.
+
+#### Trial Object Functions
+The most important function of a Trial object allow it to modify its state by predicting the future state and advancing
+to that future state.
+So, a Trial object, with the use of the run function (we use the term run and not advance because in clinical trials
+run is the way we typically describe the advancement of a trial to the future) can predict the future risk factors,
+the future treatments, and the future outcomes for all of its Populations, and hence for all of their Person objects.
+Other functions of a Trial object can report information about the state of that Trial object, for example,
+the stroke relative risk.
+This information is obtained by applying the Population object function that returns the percentage of Person
+objects with stroke to two Population objects, the treated and the control.
+
+### Object Models
+The hierarchy of the Person, Population and Trial objects is also reflected on the models of these objects.
+Models of a Population object are used in all of its Person objects, and similarly, models of a Trial object are
+used in all of its Population objects.
+
+#### Person Object Models
+Person objects do not include any models currently.
+Thus, the advance (to the future) function of a Person object requires models for risk factors, treatments and outcomes.
+
+#### Population Object Models
+Population objects include models for risk factors and outcomes.
+These models represent a self-consistent way to represent risk factors and outcomes in the USA as is, 
+without any intervention.
+Thus, a Population object can, without any additional models, predict the future of its Person objects (risk factors and outcomes) in
+a way that represents standard care in the USA.
+In order to predict the future state of a Population object in a way that represents an intervention that is not
+part of the USA care standard, then models for that treatment intervention will need to be provided to the 
+Population object advance function.
+
+#### Trial Object Models
+Trial objects include one or more models for treatments.
+Thus, a Trial object can predict the future state of a Population that represents the standard of care in the USA,
+and the future state of a Population object that represents an intervention.
+
+
+
