@@ -1,11 +1,15 @@
 Currently, there are 3 main objects in Microsim: Person objects, Population objects and Trial objects.
+The simulation is centered around these 3 objects.
 
 ### Objects
-Each object includes mainly 3 things: its state, its functions and its models.
-An object's state is essentially the information it stores, what an object ''knows''.
+Each object includes mainly 3 things: 
+- its state 
+- its functions and 
+- its models
+An object's state is essentially the information it stores about its past and present, what an object ''knows''.
 An object's functions are about what the object ''can do''.
 An object's models are specific ''instructions'' that some of the object's functions require.
-For example, a Person object has a state which is defined by the information it stores.
+For example, a Person object has a state which is defined by the information it stores about its past and present.
 A Person object also has functions which allow the object to ''do things''.
 A Person object does not include any models at this point.
 Similarly, Population objects store information, have functions and models, and the same is true for Trial objects.
