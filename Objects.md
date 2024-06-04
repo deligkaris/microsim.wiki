@@ -57,9 +57,9 @@ The most important function of a Person object allow it to modify its state by p
 in that future state.
 So, a Person object can predict future risk factors, future treatments and future outcomes.
 This information is used to alter the object's state by making the predicted future state to be the current state of the 
-Person object by advancing the time by one year.
+Person object by advancing time by one year.
 In Microsim, the function used for this is called ''advance'', since the object is advancing to the future.
-Other functions of a Person object can report information about the state of that Person object, for example, 
+Other functions of a Person object can report information about its state, for example, 
 if that object ever had a stroke outcome.
 
 #### Population Object Functions
