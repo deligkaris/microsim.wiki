@@ -23,8 +23,9 @@ Trial objects are the next highest level object because a Trial object consists 
 
 ### Object States
 The hierarchy of the Person, Population and Trial objects is reflected on the states of these objects.
-The state of a Population object is essentially the superset of the states of all of its Person objects.
-Similarly, the state of a Trial object is the superset of the states of all of its Population objects.
+The state of a Population object is essentially the set of the states of all of its Person objects.
+Similarly, the state of a Trial object is the set of the states of all of its Population objects, which is really
+ the superset of the states of all Person objects of all of its Populations.
 
 #### Person Object State
 Person objects store information regarding a person's past and present.
