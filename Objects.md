@@ -49,7 +49,8 @@ The hierarchy of the Person, Population and Trial objects is also reflected on t
 Functions of a Population object may utilize functions of its Person objects and similarly functions of a Trial object may
 utilize functions of its Population objects.
 Typically an object's functions allow it to either modify its state or report useful information about its state.
-Object functions utilize the object's state, may utilize the object's models, and may require additional models.
+When a function is applied on an object, it uses information from the object's state, it may utilize the object's models, 
+and may require additional models.
 
 #### Person Object Functions
 The most important function of a Person object allow it to modify its state by predicting its future state and advancing
