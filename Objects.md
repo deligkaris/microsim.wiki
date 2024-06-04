@@ -88,26 +88,29 @@ Thus, the object hierarchy is used to keep the code organized in that way.
 ### Object Models
 The hierarchy of the Person, Population and Trial objects is also reflected on the models of these objects.
 Models of a Population object are used in all of its Person objects, and similarly, models of a Trial object are
-used in all of its Population objects.
+used in its Population objects.
 
 #### Person Object Models
 Person objects do not include any models currently.
-Thus, the advance (to the future) function of a Person object requires models for risk factors, treatments and outcomes.
+Because a Person object's state includes its risk factors, treatments and outcomes, 
+the advance (to the future) function of a Person object requires models for risk factors, treatments and outcomes.
 
 #### Population Object Models
-Population objects include models for risk factors and outcomes.
+Population objects include models for risk factors and outcomes (not for treatments).
 These models represent a self-consistent way to represent risk factors and outcomes in the USA as is, 
 without any intervention.
 Thus, a Population object can, without any additional models, predict the future of its Person objects (risk factors and outcomes) in
 a way that represents standard care in the USA.
 In order to predict the future state of a Population object in a way that represents an intervention that is not
 part of the USA care standard, then models for that treatment intervention will need to be provided to the 
-Population object advance function.
+Population object advance function as treatment models.
 
 #### Trial Object Models
 Trial objects include one or more models for treatments.
+Because a Trial object includes one or more Populations, through its Populations, a Trial object also includes
+models for risk factors and outcomes.
 Thus, a Trial object can predict the future state of a Population that represents the standard of care in the USA,
-and the future state of a Population object that represents an intervention.
+and the future state of a Population object that represents an intervention with the use of a treatment model.
 
 
 
