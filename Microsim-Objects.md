@@ -16,11 +16,10 @@ A Person object does not include any models at this point.
 Similarly, Population objects store information, have functions and models, and the same is true for Trial objects.
 
 ### Object Hierarchy
-The main 3 objects of Microsim, have a level of organization, that is, there is a hierarchy in the simulation objects.
-Person objects are the lowest level object in Microsim. 
-Population objects are the next highest level object because a Population object consists of one or more Person objects.
-Trial objects are the next highest level object because a Trial object consists of one or more Population objects.
-The 3 objects represent 3 different levels, with Person objects being at the lowest level, and Trial objects at the highest level.
+Person, Population and Trial objects have a level of organization, that is, there is a hierarchy in these simulation objects.
+Person objects are at the lowest level in Microsim, they are the lowest level building blocks of the simulation. 
+Population objects are the next highest level object because a Population object consists of, among other things, one or more Person objects.
+Trial objects are the next highest level object because a Trial object consists of, among other things, one or more Population objects.
 
 ### Object States
 The hierarchy of the Person, Population and Trial objects is reflected on the states of these objects.
