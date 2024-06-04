@@ -4,8 +4,9 @@ The simulation is centered around these 3 objects.
 ### Objects
 Each object includes mainly 3 things: 
 - its state 
-- its functions and 
+- its functions 
 - its models
+
 An object's state is essentially the information it stores about its past and present, what an object ''knows''.
 An object's functions are about what the object ''can do''.
 An object's models are specific ''instructions'' that some of the object's functions require.
