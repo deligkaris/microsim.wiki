@@ -82,6 +82,8 @@ Other functions of a Trial object can report information about the state of that
 the stroke relative risk.
 This information is obtained by applying the Population object function that returns the percentage of Person
 objects with stroke to two Population objects, the treated and the control.
+As described above, the Population objects then subsequently apply a Person function to all of their Person objects.
+Thus, the object hierarchy is used to keep the code organized in that way.
 
 ### Object Models
 The hierarchy of the Person, Population and Trial objects is also reflected on the models of these objects.
