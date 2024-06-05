@@ -1,3 +1,5 @@
+### Static/Dynamic Risk Factors
+
 Risk factors are placed in two categories: static and dynamic.
 Static risk factors are the ones that will not change for a Person object.
 Dynamic risk factors are the ones that in principle can change for a Person object from year to year.
@@ -5,6 +7,8 @@ Dynamic risk factors are the ones that in principle can change for a Person obje
 The main difference between the two categories of risk factors is that models are needed only for the dynamic
 risk factors.
 So, in order to advance a Person object, models for the dynamic risk factors need to be provided.
+
+### Risk Factors and Person Objects
 
 Dynamic risk factors are represented in the Person object as a list, 
 with the 0 indexed element of the list the initial risk factor value.
@@ -16,6 +20,8 @@ the integer 30 represents the age of the Person object one year later and so on.
 Static risk factors are represented typically as a categorical variable.
 For example, the education static risk factor is represented by an Education Object, eg Education.HIGHSCHOOLGRADUATE.
 
+### Risk Factors and Population Objects
+
 A Population Model Repository requires objects for the static risk factors and the dynamic risk factors.
 These two objects, say StaticRiskFactorModelRepository and DynamicRiskFactorModelRepository, must have
 a _repository dictionary with its keys being the StaticRiskFactorsType object and the DynamicRiskFactorsType object respectively.
@@ -25,6 +31,17 @@ The values of the DynamicRiskFactorModelRepository._repository are the models ne
 dynamic risk factor.
 For example, the value of the DynamicRiskFactorModelRepository._repository[DynamicRiskFactorsType.AGE.value] is the AgeModel object
 that dictates how the age dynamic risk factor changes one year to the future.
+
+### Add New Risk Factor
+
+The new risk factor will need to be added to either the StaticRiskFactorsType object or the DynamicRiskFactorsType object.
+The new risk factor will also need to be added to either the CategoricalRiskFactorsType object or the
+ContinuousRiskFactorsType object.
+Lower and upper bounds for the new risk factor will need to be added to the RiskModelRepository object.
+If the new risk factor is a dynamic one, then a model object for it will need to be created and added to the 
+DynamicRiskFactorModelRepository._repository dictionary.
+The new risk factor will need to have a estimate_next_risk function that returns the value of the risk factor as predicted one year
+to the future.
 
 
 
