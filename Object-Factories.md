@@ -13,7 +13,7 @@ Object factories, one for Person objects and one for Population objects, were cr
 
 Currently, there is no need to simultaneously create a large number of Trial objects, so a Trial object factory does not exist.
 
-Each object factory returns an object of always the same class, for example, the Person Factory always returns a Person object\
+Each object factory returns an object of always the same class, for example, the Person Factory always returns a Person object
 and the Population Factory always returns a Population object.
 
 ### Person Factory
