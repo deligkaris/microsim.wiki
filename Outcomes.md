@@ -15,6 +15,12 @@ for example StrokeOutcome.
 
 ### Outcomes and Population Objects
 
+An instance of the Population class requires a PopulationModelRepository Object.
+The PopulationModelRepository._repository attribute is a dictionary with keys PopulationRepositoryType attributes.
+The values of that dictionary are the repositories for dynamic risk factors, default treatments and outcomes, one for each.
+For example, PopulationModelRepository._repository[PopulationRepositoryType.OUTCOMES.value] will store a model repository
+for all outcomes for the population.
+
 ### Add New Outcome
 
 The new Outcome will need to be included in the OutcomeType Object.
