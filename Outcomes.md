@@ -1,6 +1,18 @@
 
 ### Outcomes and Person Objects
 
+Each Person Object has a _outcomes attribute that is a dictionary with keys being the OutcomeType Objects.
+The values of that dictionary are of list type.
+Each element of that list is a tuple with two elements, the first being the age of the Outcome and the second being
+the Outcome Object.
+For example, \
+_outcomes[OutcomeType.CARDIOVASCULAR] = [(55, Outcome(OutcomeType.CARDIOVSCULAR, False)), (57, Outcome(OutcomeType.CARDIOVSCULAR, True))]
+which indicates that there have been two cardiovascular outcomes, one at age 55 and one at age 57.
+The first cardiovascular was not fatal but the second cardiovascular outcome was fatal.
+Keep in mind that an Outcome Object may have a more complex phenotype than the one shown here in the example.
+Currently, most outcomes of a Person Object are instances of the Outcome class but some are instances of an Outcome subclass,
+for example StrokeOutcome.
+
 ### Outcomes and Population Objects
 
 ### Add New Outcome
