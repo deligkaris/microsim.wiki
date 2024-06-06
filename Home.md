@@ -1,2 +1,17 @@
 Welcome to the microsim wiki!
 
+The wiki provides a high level overview of how Microsim currently works as well as various HOW TOs (for example, how to add a new outcome).
+
+We suggest that you begin with the objects wiki page that will help you understand the objects on which Microsim based upon. 
+The objects wiki page discusses the Person, Population and Trial objects which are at the center of the simulation
+and have a hierarchical organization.
+Every other object of the simulation is related in some way with one of these three objects and their functions.
+
+The object factories wiki page can help you learn how Person and Population objects are created during a simulation.
+
+The risk factors wiki page can help you learn about risk factor categories and how Person and Population objects use risk factors.
+The same applies for the default treatments and outcomes.
+
+The treatment strategies wiki page can help you learn about creating treatment interventions, 
+which are deviations from the standard of care, and how to use them with Trial objects.
+
