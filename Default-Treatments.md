@@ -11,7 +11,12 @@ advance function of a Person object, default treatment predictive models must be
 
 ### Default Treatments and Population Objects
 
-
-
+A Population object consists of its set of Person objects and the PopulationModelRepository.
+Therefore a Population object includes in the state of its Person objects the initial values of default treatments.
+A Population object therefore also includes models for all default treatments in the PopulationModelRepository.
+Once you have a Population instance you can advance to the future the default treatments of all Person objects of the Population
+without the need of additional models.
+This future however of the Person objects will represent their future under the typical standard of care, that is, 
+without any deviations from the standard of care.
 
 ### Add New Default Treatment
