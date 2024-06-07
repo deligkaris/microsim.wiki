@@ -20,3 +20,14 @@ This future however of the Person objects will represent their future under the 
 without any deviations from the standard of care.
 
 ### Add New Default Treatment
+
+The first step would be to add the new treatment in the DefaultTreatmentsType class.
+Currently, the order of these is irrelevant, so any position would work.
+
+Then in your favorite DefaultTreatmentModelRepository._repository you will need a key:value pair.
+The key will need to be the new entry in the DefaultTreatmentsType class and the value will be the
+Model object that will be used to predict the future value of the treatment for a Person object.
+
+Finally, you will need to create the Model class for the new treatment.
+The Model object will need to have a get_next_treatment function that returns the predicted future value of the treatment.
+
