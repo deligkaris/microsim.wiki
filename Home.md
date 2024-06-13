@@ -9,7 +9,7 @@ Every other object of the simulation is related in some way with one of these th
 
 The [[object factories|Object-Factories]] wiki page can help you learn how Person and Population objects are created during a simulation.
 
-The risk factors wiki page can help you learn about risk factor categories and how Person and Population objects use risk factors.
+The [[risk factors|Risk-Factors]] wiki page can help you learn about risk factor categories and how Person and Population objects use risk factors.
 The same applies for the default treatments and outcomes.
 
 The treatment strategies wiki page can help you learn about creating treatment interventions, 
