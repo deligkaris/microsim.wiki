@@ -1,7 +1,7 @@
 Currently, there are 3 main objects in Microsim: Person objects, Population objects and Trial objects.
 The entire simulation is centered around these 3 objects.
 
-![microsim-objects](docs/img/objects.png)
+![microsim-objects](https://github.com/deligkaris/microsim/blob/advanceUsingPersonObjects/docs/img/objects.png)
 
 ### Objects
 Each object includes mainly 3 things: 
