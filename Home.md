@@ -2,7 +2,7 @@ Welcome to the microsim wiki!
 
 The wiki provides a high level overview of how Microsim currently works as well as various HOW TOs (for example, how to add a new outcome).
 
-We suggest that you begin with the objects wiki page that will help you understand the objects on which Microsim based upon. 
+We suggest that you begin with the [[objects|Objects]] wiki page that will help you understand the objects on which Microsim based upon. 
 The objects wiki page discusses the Person, Population and Trial objects which are at the center of the simulation
 and have a hierarchical organization.
 Every other object of the simulation is related in some way with one of these three objects and their functions.
