@@ -25,6 +25,8 @@ Trial objects are the next highest level object because a Trial object consists 
 
 When a simulation uses the highest level object, a Trial object, then the hierarchy is used by having all Person objects reporting to the Population object they belong to, and a Population object reports to the Trial object it belongs to. A Trial object will not obtain information directly from a Person object.
 
+![object-hierarchy](https://github.com/deligkaris/microsim/blob/advanceUsingPersonObjects/docs/img/hierarchy.png)
+
 ### Object States
 The hierarchy of the Person, Population and Trial objects is reflected on the states of these objects.
 The state of a Population object is essentially the set of the states of all of its Person objects.
