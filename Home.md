@@ -12,6 +12,6 @@ The [[object factories|Object-Factories]] wiki page can help you learn how Perso
 The [[risk factors|Risk-Factors]] wiki page can help you learn about risk factor categories and how Person and Population objects use risk factors.
 The same applies for the [[default treatments|Default-Treatments]] and [[outcomes|Outcomes]].
 
-The treatment strategies wiki page can help you learn about creating treatment interventions, 
+The [[treatment strategies|Treatment-Strategies]] wiki page can help you learn about creating treatment interventions, 
 which are deviations from the standard of care, and how to use them with Trial objects.
 
